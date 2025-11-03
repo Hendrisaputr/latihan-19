@@ -1,0 +1,32 @@
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  <h1>Data Siswa</h1>
+  
+  <!--Menampilkan data siswa -->
+  
+  <p id="daftar"></p>
+  <script type="module">
+    // impor fungsi atau library atau module dari file main.js
+    import { daftarSiswa } from "./main.js"
+    
+    // menampilkan daftar siswa 
+    let dataSiswa = await daftarSiswa()
+    let teks = ''
+    
+    // lop data siswa 
+    dataSiswa.forEach((siswa) => {
+      teks += 'Nama :' + siswa.nama + ', kelas : ' + siswa.kelas
+    })
+    
+    document.getElementById('daftar').innerHTML = teks
+  </script>
+</body>
+
+</html>

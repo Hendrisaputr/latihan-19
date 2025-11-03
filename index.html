@@ -1,76 +1,23 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>HTML</title>
-  
-  <!-- HTML -->
-  
-
-  <!-- Custom Styles -->
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mengenal Firebase</title>
 </head>
-
 <body>
-  <p> latihan21</p>
-  <script>
+    <h1>Mengenal Firebase</h1>
+    <ol>
+        <li>Menambah library firebase</li>
+        <li>Menambah konfigurasi firebase</li>
+        <li>Inisialisasi firebase</li>
+        <li>Inisialisasi firestore</li>
+    </ol>
     
-    let x = 5
-    let y = 3
-    let z = 100
-    let hasil = x + y + z
-  //  alert(hasil)
-    
-    let a = 4 
-    let b = 6 
-    let nilai =a * b
-    //alert(nilai)
- 
-  let total =  prompt('menentukan diskon belanja')
-  let diskon
-       if (total > 50000) { 
-         let diskon = total*0.9
-         alert('selamat! johnson mendapatkan diskon 10')
-         alert(diskon)
-         
-       } else if (total < 50000) {
-         alert('maaf, johnson belum mendapatkan diskon')
-       }
-       
-       let umur =  prompt('m!enentukan umur')
-       if (umur < 17) { 
-         alert('kamu masih anak anak')
-       } else if (umur > 17) {
-         alert('kamu sudah dewasa')
-       }
-       let angkaRahasia = 7;
-let tebakanAndi = parseInt(prompt("Masukkan tebakan Andi:"));
-
-if (tebakanAndi === angkaRahasia) {
-  alert("Tebakan Andi benar!");
-} else if (tebakanAndi < angkaRahasia) {
-  alert("Tebakan Andi terlalu kecil");
-} else {
-  alert("Tebakan Andi terlalu besar");
-}
-</script>
-
-</body>
-</html>
-  
-  
-</script>
-
-</body>
-</html>
-  </script>
-    
-  
-  
-  
-  <script src="main.js"></script>
+    <script type="module">
+      // import fungsi atau library atau module dari filr main.js
+      import {tambahData} from "./main.js";
+      await tambahData()
+    </script>
 </body>
 </html>
